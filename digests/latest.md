@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-18 13:22 HKT
+# Daily Digest — 2026-12-19 13:11 HKT
 
 ## BBC World
-- [New Epstein files bill becomes law after US Congress overrides Trump veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-- [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
-- [US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
-- ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-- [Five countries first to receive cash from UN loss and damage climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss)
+- [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+- [US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
+- [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+- [Release of new Epstein files face uncertain path even with new law, legal experts say](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss)
+- [Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
-- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
-- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
-- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
-- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [Muse Video 2](https://dev.meta.ai/models/muse-video)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)

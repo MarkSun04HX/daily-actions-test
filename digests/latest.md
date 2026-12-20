@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-19 13:11 HKT
+# Daily Digest — 2026-12-20 12:59 HKT
 
 ## BBC World
-- [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
-- [US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
-- [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
-- [Release of new Epstein files face uncertain path even with new law, legal experts say](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss)
-- [Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)
+- [Police officers injured as Israel anti-government protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
+- [Serbia seeks international help to investigate factory explosion](https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss)
+- [Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel](https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss)
+- [Romania accuses Russia of attacking three cargo ships in Nato country's waters](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+- [Ukraine says it has identified suspect in Kyiv car bomb that killed senior general](https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
-- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-- [Muse Video 2](https://dev.meta.ai/models/muse-video)
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+- [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
+- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)

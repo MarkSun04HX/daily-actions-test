@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-22 14:44 HKT
+# Daily Digest — 2026-12-23 13:59 HKT
 
 ## BBC World
-- [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
-- [Ukrainians in 'tormented city' see life upended by Russian strikes](https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss)
-- [Large mosaic unearthed at school where Aristotle taught Alexander the Great](https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss)
-- [Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace](https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss)
-- [Two polar bears killed in Iceland after rare sighting in country](https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss)
+- [Trump confirms deal to sell historic property near White House to his library foundation](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
+- [No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss)
+- [Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+- [An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?](https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss)
+- [India-Bangladesh tensions simmer as Hasina signals bid to return](https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
-- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
-- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
+- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+- [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
+- [The Aurora Beta is here](https://aurorasilicon.org/blog/aurora-beta/)
+- [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality)

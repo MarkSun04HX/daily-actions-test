@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-24 14:03 HKT
+# Daily Digest — 2026-12-25 13:59 HKT
 
 ## BBC World
-- [Two-day Christmas ceasefire between Ukraine and Russia appears to hold](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
-- [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
-- [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
-- [Severe weather sweeps across US on busiest travel day before Christmas](https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss)
-- ['Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover](https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss)
+- [Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
+- ['We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
+- [Christmas Eve storms bring flight chaos and flood warnings to US](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss)
+- [At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss)
+- [Demand for cash jumps in Canada after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
-- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
+- [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
+- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+- [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)

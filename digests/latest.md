@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-26 13:53 HKT
+# Daily Digest — 2026-12-27 13:44 HKT
 
 ## BBC World
-- [Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
-- [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
-- [US storms leave thousands without power and travel disrupted on Christmas Day](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)
-- [Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing](https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss)
-- [South African influencer Sbahle Mpisane, 33, found dead in Johannesburg](https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss)
+- [Hezbollah's top military commander killed in Israeli air strike](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)
+- [Scores injured as Pro-Netanyahu protesters clash with Israeli police](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss)
+- [Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
+- [Finland accuses Russia of new airspace violation, days after shooting down suspected missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)
+- [Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/)
-- [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
-- [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
-- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
-- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
+- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
+- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
+- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)

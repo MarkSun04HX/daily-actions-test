@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-27 13:44 HKT
+# Daily Digest — 2026-12-28 14:31 HKT
 
 ## BBC World
-- [Hezbollah's top military commander killed in Israeli air strike](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)
-- [Scores injured as Pro-Netanyahu protesters clash with Israeli police](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss)
-- [Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
-- [Finland accuses Russia of new airspace violation, days after shooting down suspected missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)
-- [Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss)
+- [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
+- [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)
+- [Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)
+- [Serbia's student-led movement declares victory in presidential election](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)
+- [Organisers detained after 21 die at Tiakola concert crush in Cameroon](https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
-- [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
-- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
-- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
+- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+- [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- [My Little Software Factory](https://obryant.dev/p/little-software-factory/)

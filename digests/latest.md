@@ -1,15 +1,15 @@
-# Daily Digest — 2026-12-31 14:21 HKT
+# Daily Digest — 2027-01-01 14:54 HKT
 
 ## BBC World
-- [Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
-- [Second 48-hour ceasefire between Ukraine and Russia takes effect](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
-- [Australian supermarket giant Woolworths says cyber-attack cost it $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
-- [Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
-- [Al Jazeera cameraman killed in drone strike on hotel in Sudan](https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss)
+- [At least 60 dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)
+- [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
+- ['The toughest year for Cubans' - BBC reports from Havana](https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss)
+- [Trump says US working to get stranded Americans out of Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
+- [Tornado hits LA as powerful storm upends California New Year celebrations](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic)
-- [Request Your Claude Data](https://declauding.org/)
-- [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
-- [Computer, Please](https://computerplease.dev/)
-- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
+- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise)
+- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)

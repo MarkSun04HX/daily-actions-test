@@ -1,15 +1,15 @@
-# Daily Digest — 2027-01-01 14:54 HKT
+# Daily Digest — 2027-01-02 14:13 HKT
 
 ## BBC World
-- [At least 60 dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)
-- [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
-- ['The toughest year for Cubans' - BBC reports from Havana](https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss)
-- [Trump says US working to get stranded Americans out of Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
-- [Tornado hits LA as powerful storm upends California New Year celebrations](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)
+- [Kashmir villagers tell BBC they dug for avalanche survivors for days](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
+- [Inside Havana shipyard targeted by US strikes](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)
+- [Cuba says drones targeted in US strikes were for 'defensive' use](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)
+- [Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
+- ['Every step we take is a victory': One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)
 
 ## Hacker News
-- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-- [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
-- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+- [Stewart Brand Has Died](http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html)
+- [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+- [How Many Units Should Be in the Metric System? Even NIST Experts Disagree](https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree)
+- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
